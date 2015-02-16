@@ -1,1 +1,0 @@
-placeholder for SSI documentation (linked from source code)

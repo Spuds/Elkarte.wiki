@@ -1,7 +1,0 @@
-* '''0''' - waiting for email activation
-* '''1''' - activated
-* '''2''' - waiting email activation after email change
-* '''3''' - waiting for admin approval
-* '''4''' - waiting for deletion
-* '''5''' - pending COPPA
-+10 for banned users
