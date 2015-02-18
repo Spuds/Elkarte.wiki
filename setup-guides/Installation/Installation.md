@@ -14,7 +14,7 @@ Things required to install ElkArte onto your website:
 
 Once you have all the required items, follow the following steps:
 
-1. Download the ElkArte files files**
+1. Download the ElkArte files files. Files can be found at https://github.com/elkarte/Elkarte/releases/tag/v1.0.2
 2. Once down, open up your web host and find your FTP access
 3. Open up your FTP and fill in the details (tutorials can be found on Google)
 4. Once connected, find the ElkArte files from your computer and upload them to the site's file manager (tutorials can be found on Google)
@@ -30,7 +30,4 @@ Once you have completed all the steps above, follow the steps below:
 9. Finally, once at is done, click next and it'll tell you that it has created some rows and tables
 10. Voila! There you have it! Your own forum! 
 
-Please note: Page still has to be improved. 
-
-**Find download link
-
+Please note: Page still has to be improved.
