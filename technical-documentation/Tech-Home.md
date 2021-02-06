@@ -15,12 +15,12 @@ For the actual code documentation, please check our [Code Documentation](http://
 ## Functions and Variables
 * About [$user_info](user-info) variable
 * About the [createList()](Createlist) function.
-* About [Template Layers](Template layers).
-* About [is_activated](is activated) values.
+* About [Template Layers](Template-layers).
+* About [is_activated](is-activated) values.
 
 ## Customization
-* [Create a theme](Make a new theme)
-* [Create an Addon](Create an Addon)
+* [Create a theme](Make-a-new-theme)
+* [Create an Addon](Create-an-Addon)
 
 ## GitHub
 * [Workflow](Github-Workflow)
