@@ -16,7 +16,7 @@ For the actual code documentation, please check our [Code Documentation](http://
 * About [$user_info](user-info) variable
 * About the [createList()](Createlist) function.
 * About [Template Layers](Template-layers).
-* About [is_activated](is-activated) values.
+* About [is_activated](is_activated) values.
 
 ## Customization
 * [Create a theme](Make-a-new-theme)
